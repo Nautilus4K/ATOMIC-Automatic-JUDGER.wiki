@@ -1,0 +1,1 @@
+Please do not redistribute without credits
