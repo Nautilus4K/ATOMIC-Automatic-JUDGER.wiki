@@ -41,3 +41,5 @@ To enable actual judging, run the command:
 ```bash
 python judge.py
 ```
+---
+If you need any in depth tutorials, there are multiple pages.
