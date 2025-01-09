@@ -1,0 +1,5 @@
+Judging
+Editing
+Publishing
+Creating accounts
+Managing contests
